@@ -1,0 +1,14 @@
+{
+  "name": "env-drift",
+  "owner": {
+    "name": "LeonTab-3"
+  },
+  "description": "Warns when Claude adds an environment variable that is missing from .env.example.",
+  "plugins": [
+    {
+      "name": "env-drift",
+      "source": "./",
+      "description": "Warns when Claude adds an environment variable that is missing from .env.example."
+    }
+  ]
+}

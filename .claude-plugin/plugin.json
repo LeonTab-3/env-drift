@@ -1,0 +1,17 @@
+{
+  "name": "env-drift",
+  "version": "0.1.0",
+  "description": "Warns when Claude adds an environment variable that is missing from .env.example.",
+  "author": {
+    "name": "LeonTab-3",
+    "url": "https://github.com/LeonTab-3"
+  },
+  "repository": "https://github.com/LeonTab-3/env-drift",
+  "license": "MIT",
+  "keywords": [
+    "env",
+    "dotenv",
+    "hooks",
+    "config"
+  ]
+}
